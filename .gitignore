@@ -1,3 +1,6 @@
 /node_modules
 
 node_modules
+
+# server env file (copy .env.example); client/.env only holds the public API URL
+/.env
